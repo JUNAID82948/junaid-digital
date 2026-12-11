@@ -282,6 +282,5 @@ JUNAID DIGITAL
 
 Building Intelligent Digital Products for a Smarter World.
 
-</div>wc -l README.md
-wc -l README.md
-head -n 10 README.md
+
+</div>
